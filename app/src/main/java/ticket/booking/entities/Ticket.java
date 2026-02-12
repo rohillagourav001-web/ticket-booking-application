@@ -90,4 +90,4 @@ public class Ticket{
         this.train = train;
     }
 
-}
+}//ok
